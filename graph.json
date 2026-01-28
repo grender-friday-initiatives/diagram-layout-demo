@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "generatedAt": "2026-01-28T07:57:21.203Z",
+    "layout": {
+      "direction": "RIGHT",
+      "nodeSpacing": 60,
+      "layerSpacing": 120,
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "nodes": [
+    {
+      "id": "users",
+      "type": "default",
+      "data": {
+        "label": "users",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "orders",
+      "type": "default",
+      "data": {
+        "label": "orders",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "auth_engine",
+      "type": "default",
+      "data": {
+        "label": "auth_engine",
+        "kind": "engine"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "order_engine",
+      "type": "default",
+      "data": {
+        "label": "order_engine",
+        "kind": "engine"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "auth_engine->users:reads",
+      "source": "auth_engine",
+      "target": "users",
+      "label": "reads"
+    },
+    {
+      "id": "order_engine->users:reads",
+      "source": "order_engine",
+      "target": "users",
+      "label": "reads"
+    },
+    {
+      "id": "order_engine->orders:writes",
+      "source": "order_engine",
+      "target": "orders",
+      "label": "writes"
+    }
+  ]
+}

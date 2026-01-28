@@ -1,0 +1,11 @@
+{
+  "name": "diagram-layout-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:graph": "node tools/build-graph.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
