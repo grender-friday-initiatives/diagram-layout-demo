@@ -1,0 +1,9 @@
+layout:
+  direction: RIGHT
+  nodeSpacing: 60
+  layerSpacing: 120
+  edgeRouting: ORTHOGONAL
+
+wiring:
+  tablesFrom: schemas/tables.yaml
+  enginesFrom: schemas/engines.yaml

@@ -1,0 +1,6 @@
+tables:
+  - id: users
+    label: users
+
+  - id: orders
+    label: orders

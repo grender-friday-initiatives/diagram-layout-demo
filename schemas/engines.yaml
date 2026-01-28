@@ -1,0 +1,10 @@
+engines:
+  - id: auth_engine
+    label: auth_engine
+    reads: [users]
+    writes: []
+
+  - id: order_engine
+    label: order_engine
+    reads: [users]
+    writes: [orders]
