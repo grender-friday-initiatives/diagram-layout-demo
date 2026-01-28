@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "generatedAt": "2026-01-28T08:11:30.718Z",
+    "layout": {
+      "direction": "RIGHT",
+      "nodeSpacing": 60,
+      "layerSpacing": 120,
+      "edgeRouting": "ORTHOGONAL"
+    }
+  },
+  "nodes": [
+    {
+      "id": "users",
+      "type": "default",
+      "data": {
+        "label": "users",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "orders",
+      "type": "default",
+      "data": {
+        "label": "orders",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "payments",
+      "type": "default",
+      "data": {
+        "label": "payments",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "audit_logs",
+      "type": "default",
+      "data": {
+        "label": "audit_logs",
+        "kind": "table"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "auth_engine",
+      "type": "default",
+      "data": {
+        "label": "auth_engine",
+        "kind": "engine"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "order_engine",
+      "type": "default",
+      "data": {
+        "label": "order_engine",
+        "kind": "engine"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "billing_engine",
+      "type": "default",
+      "data": {
+        "label": "billing_engine",
+        "kind": "engine"
+      },
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "auth_engine->users:reads",
+      "source": "auth_engine",
+      "target": "users",
+      "label": "reads"
+    },
+    {
+      "id": "order_engine->users:reads",
+      "source": "order_engine",
+      "target": "users",
+      "label": "reads"
+    },
+    {
+      "id": "order_engine->orders:writes",
+      "source": "order_engine",
+      "target": "orders",
+      "label": "writes"
+    },
+    {
+      "id": "billing_engine->orders:reads",
+      "source": "billing_engine",
+      "target": "orders",
+      "label": "reads"
+    },
+    {
+      "id": "billing_engine->users:reads",
+      "source": "billing_engine",
+      "target": "users",
+      "label": "reads"
+    },
+    {
+      "id": "billing_engine->payments:writes",
+      "source": "billing_engine",
+      "target": "payments",
+      "label": "writes"
+    },
+    {
+      "id": "billing_engine->audit_logs:writes",
+      "source": "billing_engine",
+      "target": "audit_logs",
+      "label": "writes"
+    }
+  ]
+}

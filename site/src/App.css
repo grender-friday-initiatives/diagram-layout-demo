@@ -1,0 +1,6 @@
+.shell { height: 100vh; display: flex; flex-direction: column; }
+.topbar { height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; border-bottom: 1px solid #ddd; }
+.title { font-weight: 600; }
+.canvas { flex: 1; min-height: 0; }
+button { padding: 6px 10px; border: 1px solid #ccc; background: white; border-radius: 8px; cursor: pointer; }
+button:hover { background: #f6f6f6; }
